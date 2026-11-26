@@ -32,6 +32,8 @@ npm run watch
 
 The plugin runs in Logi Plugin Service and appears in Logi Options+ as Homey Keypad Bridge when the service reloads it. To create a distributable package, run `npm run build:pack`.
 
+To update the locally installed development plugin, run `npm run build` followed by `npm run link`. For a marketplace update, increment the version in both `package.json` and `package/metadata/LoupedeckPackage.yaml`, then run `npm run build:pack`. This creates `HomeyKeypadBridge.lplug4` in this directory.
+
 In watch mode, the terminal reports build and link status. Runtime messages are written by Logi Plugin Service. On Windows, follow them in PowerShell with:
 
 ```powershell
