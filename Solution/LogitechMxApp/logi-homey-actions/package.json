@@ -1,6 +1,6 @@
 {
   "name": "homey-keypad-bridge",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A plugin created with the Logi Plugin SDK",
   "type": "module",
   "main": "./dist/index.mjs",
